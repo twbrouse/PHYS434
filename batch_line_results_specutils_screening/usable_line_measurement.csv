@@ -1,0 +1,1 @@
+gaia_source_id,mjd,z_ref,local_path,line,n_gaussians,status,fit_quality,line_flux_1e-17,flux_err_formal_1e-17,formal_snr,line_reduced_chi2,bic,n_fit_pixels,width_at_bound,masked_flux_fraction,center_A,fwhm_km_s,component1_center_A,component1_sigma_km_s,component2_center_A,component2_sigma_km_s
